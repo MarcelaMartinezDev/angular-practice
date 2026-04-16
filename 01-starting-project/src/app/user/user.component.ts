@@ -12,6 +12,7 @@ type User = {
   templateUrl: './user.component.html',
   styleUrl: './user.component.css',
 })
+
 export class UserComponent {
   @Input({ required: true }) user!: User;
   @Output() select = new EventEmitter();
